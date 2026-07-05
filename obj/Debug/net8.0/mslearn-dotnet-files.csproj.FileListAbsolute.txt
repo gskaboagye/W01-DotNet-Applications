@@ -1,0 +1,17 @@
+C:\Users\bm\Desktop\W01-DotNet-Applications\bin\Debug\net8.0\mslearn-dotnet-files.exe
+C:\Users\bm\Desktop\W01-DotNet-Applications\bin\Debug\net8.0\mslearn-dotnet-files.deps.json
+C:\Users\bm\Desktop\W01-DotNet-Applications\bin\Debug\net8.0\mslearn-dotnet-files.runtimeconfig.json
+C:\Users\bm\Desktop\W01-DotNet-Applications\bin\Debug\net8.0\mslearn-dotnet-files.dll
+C:\Users\bm\Desktop\W01-DotNet-Applications\bin\Debug\net8.0\mslearn-dotnet-files.pdb
+C:\Users\bm\Desktop\W01-DotNet-Applications\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\bm\Desktop\W01-DotNet-Applications\obj\Debug\net8.0\mslearn-dotnet-files.csproj.AssemblyReference.cache
+C:\Users\bm\Desktop\W01-DotNet-Applications\obj\Debug\net8.0\mslearn-dotnet-files.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bm\Desktop\W01-DotNet-Applications\obj\Debug\net8.0\mslearn-dotnet-files.AssemblyInfoInputs.cache
+C:\Users\bm\Desktop\W01-DotNet-Applications\obj\Debug\net8.0\mslearn-dotnet-files.AssemblyInfo.cs
+C:\Users\bm\Desktop\W01-DotNet-Applications\obj\Debug\net8.0\mslearn-dotnet-files.csproj.CoreCompileInputs.cache
+C:\Users\bm\Desktop\W01-DotNet-Applications\obj\Debug\net8.0\mslearn-.B594992A.Up2Date
+C:\Users\bm\Desktop\W01-DotNet-Applications\obj\Debug\net8.0\mslearn-dotnet-files.dll
+C:\Users\bm\Desktop\W01-DotNet-Applications\obj\Debug\net8.0\refint\mslearn-dotnet-files.dll
+C:\Users\bm\Desktop\W01-DotNet-Applications\obj\Debug\net8.0\mslearn-dotnet-files.pdb
+C:\Users\bm\Desktop\W01-DotNet-Applications\obj\Debug\net8.0\mslearn-dotnet-files.genruntimeconfig.cache
+C:\Users\bm\Desktop\W01-DotNet-Applications\obj\Debug\net8.0\ref\mslearn-dotnet-files.dll

@@ -1,0 +1,14 @@
+C:\Users\bm\Desktop\W01-DotNet-Applications\FileDirectoryApp\bin\Debug\net10.0\FileDirectoryApp.exe
+C:\Users\bm\Desktop\W01-DotNet-Applications\FileDirectoryApp\bin\Debug\net10.0\FileDirectoryApp.deps.json
+C:\Users\bm\Desktop\W01-DotNet-Applications\FileDirectoryApp\bin\Debug\net10.0\FileDirectoryApp.runtimeconfig.json
+C:\Users\bm\Desktop\W01-DotNet-Applications\FileDirectoryApp\bin\Debug\net10.0\FileDirectoryApp.dll
+C:\Users\bm\Desktop\W01-DotNet-Applications\FileDirectoryApp\bin\Debug\net10.0\FileDirectoryApp.pdb
+C:\Users\bm\Desktop\W01-DotNet-Applications\FileDirectoryApp\obj\Debug\net10.0\FileDirectoryApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bm\Desktop\W01-DotNet-Applications\FileDirectoryApp\obj\Debug\net10.0\FileDirectoryApp.AssemblyInfoInputs.cache
+C:\Users\bm\Desktop\W01-DotNet-Applications\FileDirectoryApp\obj\Debug\net10.0\FileDirectoryApp.AssemblyInfo.cs
+C:\Users\bm\Desktop\W01-DotNet-Applications\FileDirectoryApp\obj\Debug\net10.0\FileDirectoryApp.csproj.CoreCompileInputs.cache
+C:\Users\bm\Desktop\W01-DotNet-Applications\FileDirectoryApp\obj\Debug\net10.0\FileDirectoryApp.dll
+C:\Users\bm\Desktop\W01-DotNet-Applications\FileDirectoryApp\obj\Debug\net10.0\refint\FileDirectoryApp.dll
+C:\Users\bm\Desktop\W01-DotNet-Applications\FileDirectoryApp\obj\Debug\net10.0\FileDirectoryApp.pdb
+C:\Users\bm\Desktop\W01-DotNet-Applications\FileDirectoryApp\obj\Debug\net10.0\FileDirectoryApp.genruntimeconfig.cache
+C:\Users\bm\Desktop\W01-DotNet-Applications\FileDirectoryApp\obj\Debug\net10.0\ref\FileDirectoryApp.dll
